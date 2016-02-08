@@ -8,5 +8,5 @@ http://codepen.io/Dragonza/pen/avzyqB
 Quote generator machine - done
 http://codepen.io/Dragonza/pen/RWVYYj 
 
-Pomodoro Timer  - in progress
+Pomodoro Timer  - Done
 http://codepen.io/Dragonza/pen/meQXgq
